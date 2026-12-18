@@ -45,7 +45,7 @@
   if(q||save||(coarse&&(mem<=4||cores<=4)))document.documentElement.classList.add("lite");
 }catch(e){document.documentElement.classList.add("lite")}})();</script>
 <title>PLAGPARTY — Less feed. More friends. | Party rooms app for Android</title>
-<link rel="stylesheet" href="/assets/site.css?v=4" />
+<link rel="stylesheet" href="/assets/site.css?v=6" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
@@ -1397,13 +1397,13 @@ html.lite .livebg i{animation-duration:40s}
 <header class="topbar" id="topbar">
   <a class="tb-brand" href="/" aria-label="PLAGPARTY home"><img src="/assets/icon-192.png" width="38" height="38" alt="" /><span>PLAG<em>PARTY</em></span></a>
   <nav class="tb-links" aria-label="Main">
-    <a href="/" data-nav>Home</a><a href="/download" data-nav>Download</a><a href="/#features">Features</a><a href="/safety" data-nav>Safety</a><a href="/#aurora">Plag Guy</a>
+    <a href="/" data-nav>Home</a><a href="/download" data-nav>Download</a><a href="/#party-board">Features</a><a href="/safety" data-nav>Safety</a>
   </nav>
   <a class="tb-cta" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download>Download</a>
   <button class="tb-menu" type="button" aria-expanded="false" aria-controls="tbSheet" aria-label="Menu"><span></span><span></span></button>
 </header>
 <nav class="tb-sheet" id="tbSheet" aria-label="Menu" hidden>
-  <a href="/">Home</a><a href="/download">Download</a><a href="/#features">Features</a><a href="/safety">Safety</a><a href="/#aurora">Plag Guy</a><a href="https://plagpartysocial.vercel.app" target="_blank" rel="noopener">Open Web App</a>
+  <a href="/">Home</a><a href="/download">Download</a><a href="/#party-board">Features</a><a href="/safety">Safety</a><a href="https://plagpartysocial.vercel.app" target="_blank" rel="noopener">Open Web App</a>
 </nav>
 
 <main>
@@ -1440,21 +1440,7 @@ html.lite .livebg i{animation-duration:40s}
 
 
 <!-- ================= LIQUID SCULPTURE HERO · PLAG GUY PARTICLES ================= -->
-<section class="liquid" id="liquid" aria-label="Plag Guy, rebuilt from liquid particles. Move across him and he melts, then settles back.">
-  <div class="lq-word" aria-hidden="true">PLAG<em>PARTY</em></div>
-  <img class="lq-fallback" src="assets/img-dcc6074594.webp" alt="Plag Guy — black sphere, red bucket hat with a yellow patch, white eyes and moustache" width="900" height="900" />
-  <canvas id="lqCanvas" aria-hidden="true"></canvas>
-  <img class="lq-badge" src="assets/icon-192.png" alt="" width="58" height="58" />
-  <div class="lq-copy">
-    <p class="eyebrow">Meet Plag Guy</p>
-    <h2>Say hi to<br /><span class="hl">Plag Guy.</span></h2>
-    <p>That is our logo, rebuilt particle by particle. Run your cursor through him — he turns liquid, then settles back crisp, just like a good room ends.</p>
-    <div class="lq-actions">
-      <a class="btn btn-red shimmer-ring" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download>Get the App <span class="stk stk-btn" data-sticker="next" data-color="#E63946" aria-hidden="true"></span></a>
-      <span class="lq-hint"><span class="dot" aria-hidden="true"></span><span class="fine">Move across Plag Guy</span><span class="touch">Touch Plag Guy</span></span>
-    </div>
-  </div>
-</section>
+
 
 <!-- ================= SECTION 2 · HELIX RIBBON ================= -->
 <section class="helix" id="story" aria-label="Less feed. More friends. Scroll to spin through PLAGPARTY features.">
@@ -1495,25 +1481,7 @@ html.lite .livebg i{animation-duration:40s}
 
 
 <!-- ================= EDGE BLUR MARQUEE · PARTY WALL ================= -->
-<section class="marquee" id="party-wall" aria-label="Inside PLAGPARTY — feature cards drifting past">
-  <div class="mq-root" id="mqRoot" tabindex="0" role="region" aria-roledescription="image marquee"
-       aria-label="12 ways to party on PLAGPARTY" aria-describedby="mqHint" aria-keyshortcuts="ArrowLeft ArrowRight">
-    <canvas id="mqCanvas" aria-hidden="true"></canvas>
-    <div class="mq-flat" id="mqFlat" aria-hidden="true"></div>
-    <div class="mq-panel" aria-hidden="true"></div>
-    <div class="mq-content">
-      <span class="mq-pill"><img src="assets/img-dcc6074594.webp" alt="" width="34" height="34" /><span>Drag the wall</span></span>
-      <h2>12 ways<br /><span class="hl">to party.</span></h2>
-      <p class="mq-sub">Party Rooms, Plag Guy, Party Jam, games and more — every card is a room waiting for your crew.</p>
-      <a class="btn btn-red shimmer-ring" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download>Get the App
-        <span class="stk stk-btn" data-sticker="next" data-color="#E63946" aria-hidden="true"></span>
-      </a>
-      <p class="mq-hint"><span class="arr" aria-hidden="true">←</span> Drag the rows <span class="arr" aria-hidden="true">→</span></p>
-    </div>
-    <p class="sr-only" id="mqHint">Use the Left and Right arrow keys to push the rows of feature cards. With a mouse or touch, drag a row sideways to move it.</p>
-    <ul class="sr-only" aria-label="Features in the marquee" id="mqList"></ul>
-  </div>
-</section>
+
 
 
 <!-- ================= SOFT AURORA / SILK PARTY BOARD · MAGIC BENTO ================= -->
@@ -1681,6 +1649,36 @@ html.lite .livebg i{animation-duration:40s}
 </section>
 
 <!-- ================= SECTION 3 · DOWNLOAD ================= -->
+
+
+<!-- ================= SECTION 4 · WHY PLAGPARTY ================= -->
+<section class="why has-live" aria-label="Why PLAGPARTY">
+  <div class="livebg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="section-head reveal">
+    <p class="eyebrow">Why PLAGPARTY</p>
+    <h2>Built for friends,<br />not for <span class="hl">the algorithm.</span></h2>
+  </div>
+  <div class="why-grid">
+    <article class="why-card why-red reveal">
+      <img class="art-img" src="assets/img-3b70acc9b8.webp" alt="A phone feed bursting into confetti while friends laugh in a red party room" width="760" height="760" loading="lazy" />
+      <span class="f-icon stk" data-sticker="nofeed" data-color="#E63946" aria-hidden="true"></span>
+      <div class="why-body"><h3>No feed, no followers</h3>
+      <p>Nothing to doomscroll. No follower counts, no endless timeline — just rooms with people you actually know.</p></div>
+    </article>
+    <article class="why-card why-red reveal">
+      <img class="art-img" src="assets/img-af8d7a7f32.webp" alt="Friends laughing together on a sofa in a warm party room with speech bubbles" width="760" height="760" loading="lazy" />
+      <span class="f-icon stk" data-sticker="instant" data-color="#E63946" aria-hidden="true"></span>
+      <div class="why-body"><h3>Rooms that end</h3>
+      <p>When the room ends, the session ends. You came to hang out with friends — then you go back to your life.</p></div>
+    </article>
+    <article class="why-card why-red reveal">
+      <img class="art-img" src="assets/img-6203e6cd1f.webp" alt="Plag Guy — black sphere, red bucket hat with yellow patch, white oval eyes and moustache — in a neon party room" width="760" height="760" loading="lazy" />
+      <span class="f-icon stk" data-sticker="bot" data-color="#E63946" aria-hidden="true"></span>
+      <div class="why-body"><h3>Plag Guy sends you back to people</h3>
+      <p>An AI friend in Hindi, English and Hinglish who starts the fun — then nudges you back to your real friends.</p></div>
+    </article>
+  </div>
+</section>
 <section class="download" id="download" aria-label="Download PLAGPARTY">
   <div class="download-inner">
     <div class="reveal">
@@ -1741,97 +1739,11 @@ html.lite .livebg i{animation-duration:40s}
   </div>
 </section>
 
-<!-- ================= SECTION 4 · WHY PLAGPARTY ================= -->
-<section class="why has-live" aria-label="Why PLAGPARTY">
-  <div class="livebg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <div class="section-head reveal">
-    <p class="eyebrow">Why PLAGPARTY</p>
-    <h2>Built for friends,<br />not for <span class="hl">the algorithm.</span></h2>
-  </div>
-  <div class="why-grid">
-    <article class="why-card why-red reveal">
-      <img class="art-img" src="assets/img-3b70acc9b8.webp" alt="A phone feed bursting into confetti while friends laugh in a red party room" width="760" height="760" loading="lazy" />
-      <span class="f-icon stk" data-sticker="nofeed" data-color="#E63946" aria-hidden="true"></span>
-      <div class="why-body"><h3>No feed, no followers</h3>
-      <p>Nothing to doomscroll. No follower counts, no endless timeline — just rooms with people you actually know.</p></div>
-    </article>
-    <article class="why-card why-red reveal">
-      <img class="art-img" src="assets/img-af8d7a7f32.webp" alt="Friends laughing together on a sofa in a warm party room with speech bubbles" width="760" height="760" loading="lazy" />
-      <span class="f-icon stk" data-sticker="instant" data-color="#E63946" aria-hidden="true"></span>
-      <div class="why-body"><h3>Rooms that end</h3>
-      <p>When the room ends, the session ends. You came to hang out with friends — then you go back to your life.</p></div>
-    </article>
-    <article class="why-card why-red reveal">
-      <img class="art-img" src="assets/img-6203e6cd1f.webp" alt="Plag Guy — black sphere, red bucket hat with yellow patch, white oval eyes and moustache — in a neon party room" width="760" height="760" loading="lazy" />
-      <span class="f-icon stk" data-sticker="bot" data-color="#E63946" aria-hidden="true"></span>
-      <div class="why-body"><h3>Plag Guy sends you back to people</h3>
-      <p>An AI friend in Hindi, English and Hinglish who starts the fun — then nudges you back to your real friends.</p></div>
-    </article>
-  </div>
-</section>
-
 <!-- ================= ALL FEATURES ================= -->
-<section class="features has-live" id="features" aria-label="Everything inside PLAGPARTY">
-  <div class="livebg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <div class="section-head reveal">
-    <p class="eyebrow">Inside the party</p>
-    <h2>Everything happens<br /><span class="hl">in the room.</span></h2>
-    <p class="sub">Talk, play, sketch and listen — together, beyond the feed.</p>
-  </div>
-  <div class="feat-grid" id="featGrid"></div>
-  <div class="cta-band reveal">
-    <img class="cta-logo" src="assets/img-75b91c6a3e.webp" alt="Plag Guy 3D logo — black sphere, red bucket hat with yellow patch, white oval eyes and moustache" width="1100" height="1240" loading="lazy" />
-    <div>
-      <h3>Your crew is waiting.</h3>
-      <p>Start a room in one tap. Friends join from a link.</p>
-    </div>
-    <div class="actions">
-      <a class="btn btn-cream" href="https://plagpartysocial.vercel.app" target="_blank" rel="noopener">Open Web App <span class="stk stk-btn" data-sticker="next" data-color="#E63946" aria-hidden="true"></span></a>
-      <a class="btn" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download>Download App <span class="stk stk-btn" data-sticker="download" data-color="#E63946" aria-hidden="true"></span></a>
-    </div>
-  </div>
-</section>
+
 
 <!-- ================= PREMIUM AURORA · REACTING PLAG GUY ================= -->
-<section class="aurora" id="aurora" aria-label="PLAGPARTY premium aurora — Plag Guy watches your cursor, blink and tap him">
-  <canvas id="auCanvas" aria-hidden="true"></canvas>
-  <div class="au-grain" aria-hidden="true"></div>
-  <div class="au-inner">
-    <p class="au-eyebrow">Together, beyond the feed</p>
-    <h2 class="au-title">PLAG<em>PARTY</em></h2>
-    <p class="au-sub">Less feed. More friends. Plag Guy is watching — move around, he follows. Tap him, he parties.</p>
-    <div class="au-mascot" id="auMascot" role="button" tabindex="0" aria-label="Plag Guy — tap to make him bounce">
-      <img src="assets/img-25eab98854.webp" alt="Plag Guy close-up — black sphere, red bucket hat with a yellow patch, white oval eyes and moustache" width="900" height="900" loading="lazy" />
-      <span class="au-eye left" aria-hidden="true"></span>
-      <span class="au-eye right" aria-hidden="true"></span>
-    </div>
-    <p><span class="au-hint"><span class="dot" aria-hidden="true"></span>He sees you · tap Plag Guy</span></p>
-    <div class="au-boxes">
-      <article class="au-box tilt3d">
-        <img class="art-img" src="assets/img-af8d7a7f32.webp" alt="" width="760" height="760" loading="lazy" />
-        <span class="stk" data-sticker="messages" data-color="#E63946" aria-hidden="true"></span>
-        <h3>Live Party Rooms</h3>
-        <p>Your crew, live in one room — talk, laugh and hang out, then the room ends and so does the scroll.</p>
-      </article>
-      <article class="au-box tilt3d">
-        <img class="art-img" src="assets/img-6203e6cd1f.webp" alt="" width="760" height="760" loading="lazy" />
-        <span class="stk" data-sticker="bot" data-color="#E63946" aria-hidden="true"></span>
-        <h3>Plag Guy AI</h3>
-        <p>A Hinglish AI friend with Ultra Vision — he starts the fun, then sends you back to real people.</p>
-      </article>
-      <article class="au-box tilt3d">
-        <img class="art-img" src="assets/img-1f90ca133f.webp" alt="" width="760" height="760" loading="lazy" />
-        <span class="stk" data-sticker="music" data-color="#E63946" aria-hidden="true"></span>
-        <h3>Party Jam + Games</h3>
-        <p>Synced music, 100+ games, whiteboard and Werewolf — everything happens inside the room.</p>
-      </article>
-    </div>
-    <div class="au-actions">
-      <a class="btn btn-red shimmer-ring" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download>Get the App <span class="stk stk-btn" data-sticker="next" data-color="#E63946" aria-hidden="true"></span></a>
-      <a class="btn btn-cream" href="https://plagpartysocial.vercel.app" target="_blank" rel="noopener">Open Web App</a>
-    </div>
-  </div>
-</section>
+
 </main>
 
 <footer class="vale" id="waitlist" aria-label="Join the PLAGPARTY launch list">
@@ -1961,15 +1873,7 @@ html.lite .livebg i{animation-duration:40s}
 </footer>
 
 
-<nav class="dock" id="dock" aria-label="PLAGPARTY dock">
-  <a class="dock-item" href="#top" data-dock="top"><span class="dock-tip">Home — drive the car</span><span class="stk" data-sticker="home" data-color="#E63946" aria-hidden="true"></span><small>Home</small></a>
-  <a class="dock-item" href="#story" data-dock="story"><span class="dock-tip">Rooms — the helix</span><span class="stk" data-sticker="messages" data-color="#E63946" aria-hidden="true"></span><small>Rooms</small></a>
-  <a class="dock-item" href="#party-board" data-dock="party-board"><span class="dock-tip">Party Board — bento</span><span class="stk" data-sticker="play" data-color="#E63946" aria-hidden="true"></span><small>Board</small></a>
-  <a class="dock-item dock-center" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download data-dock="download"><span class="dock-tip">Get PLAGPARTY</span><img class="dock-face" src="assets/img-a51befab44.webp" alt="" width="900" height="900" /><small>Get App</small></a>
-  <a class="dock-item" href="#garden" data-dock="garden"><span class="dock-tip">Party Garden</span><span class="stk" data-sticker="favorite" data-color="#E63946" aria-hidden="true"></span><small>Garden</small></a>
-  <a class="dock-item" href="#features" data-dock="features"><span class="dock-tip">Everything inside</span><span class="stk" data-sticker="instant" data-color="#E63946" aria-hidden="true"></span><small>Inside</small></a>
-  <a class="dock-item" href="#aurora" data-dock="aurora"><span class="dock-tip">Plag Guy aurora</span><span class="stk" data-sticker="bot" data-color="#E63946" aria-hidden="true"></span><small>Plag Guy</small></a>
-</nav>
+
 <div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
   <div class="modal">
     <div class="m-top"><h2 id="modalTitle"></h2><button class="x" id="modalX" type="button" aria-label="Close">✕</button></div>
@@ -2202,7 +2106,7 @@ FEATURES.slice(0,6).forEach(function(f,i){
   grid.appendChild(el); gridCards.push(el);
 });
 /* all-features list */
-$("#featGrid").innerHTML=FEATURES.map(function(f,i){
+($("#featGrid")||{}).innerHTML=FEATURES.map(function(f,i){
   return '<article class="feat reveal"><div class="feat-art art-'+f.a+'"><img class="art-img" src="'+FEAT_ART[f.i]+'" alt="'+f.t+' — rich 3D party artwork" width="760" height="760" loading="lazy" />'+
     '<span class="f-icon stk">'+icon(f.i)+'</span><span class="f-num">'+String(i+1).padStart(2,"0")+'</span></div>'+
     '<div class="feat-body"><h3>'+f.t+'</h3><p>'+f.d+'</p>'+
@@ -2347,7 +2251,7 @@ if(reduced||lite){
 (function(){
 var root=$("#mqRoot"); if(!root)return;
 var canvas=$("#mqCanvas"), flatBox=$("#mqFlat");
-$("#mqList").innerHTML=FEATURES.map(function(f){return "<li>"+f.t+" — "+f.d+(f.soon?" (coming soon)":"")+"</li>"}).join("");
+($("#mqList")||{}).innerHTML=FEATURES.map(function(f){return "<li>"+f.t+" — "+f.d+(f.soon?" (coming soon)":"")+"</li>"}).join("");
 var ROWS=[[0,1,2,3,4,5],[11,10,9,8,7,6],[3,4,5,6,7,8]];
 var DIRS=[-1,1,-1]; /* pos velocity sign per row: middle row against the other two */
 var pos=[0.2,2.8,1.15], vel=[0,0,0];
@@ -3602,237 +3506,6 @@ kick();
   }
   if(window.requestIdleCallback)requestIdleCallback(load,{timeout:1000});
   else setTimeout(load,60);
-})();
-</script>
-
-<script>
-/* ---------- Liquid Sculpture Hero: Plag Guy rebuilt from GPU particles ----------
-   Samples the mascot image's own pixels (flood-filling the black backdrop
-   away so the dark sphere survives), then draws them as WebGL2 points.
-   Cursor/touch injects energy: nearby particles swirl and flow like liquid,
-   then settle back to their exact home pixels. No WebGL2 or reduced motion
-   keeps the static mascot image. Pauses off-screen. */
-(function(){
-"use strict";
-var section=document.getElementById("liquid");
-var canvas=document.getElementById("lqCanvas");
-if(!section||!canvas)return;
-var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-if(reduced||document.documentElement.classList.contains("lite"))return; /* static mascot stays */
-var __started=false;
-function __init(){
-if(__started)return;__started=true;
-var gl=canvas.getContext("webgl2",{alpha:true,antialias:false,depth:false,stencil:false});
-if(!gl)return; /* static fallback stays */
-
-var VERT="#version 300 es\n"+
-"layout(location=0) in vec2 aPos;\n"+
-"layout(location=1) in vec3 aColor;\n"+
-"layout(location=2) in vec2 aSeed;\n"+
-"uniform vec2 uCenter; uniform vec2 uScale; uniform vec2 uPointer;\n"+
-"uniform vec2 uVel; uniform float uEnergy; uniform float uTime; uniform float uPoint;\n"+
-"out vec3 vColor; out float vGlow;\n"+
-"void main(){\n"+
-"  vec2 p=aPos;\n"+
-"  vec2 d=p-uPointer;\n"+
-"  float dist=length(d);\n"+
-"  float fall=exp(-dist*dist*3.4)*uEnergy;\n"+
-"  vec2 dir=d/max(dist,0.001);\n"+
-"  vec2 tangent=vec2(-dir.y,dir.x);\n"+
-"  float wob=sin(p.y*13.0+uTime*3.2+aSeed.x*6.2831)*0.5+sin(p.x*11.0-uTime*2.6+aSeed.y*6.2831)*0.5;\n"+
-"  p+=tangent*fall*0.17;\n"+
-"  p+=dir*fall*0.09;\n"+
-"  p+=uVel*fall*0.55;\n"+
-"  p+=vec2(wob,-wob)*fall*0.035;\n"+
-"  p+=vec2(sin(uTime*0.9+aSeed.x*6.2831),cos(uTime*0.8+aSeed.y*6.2831))*0.0016;\n"+
-"  vColor=aColor;\n"+
-"  vGlow=fall;\n"+
-"  gl_Position=vec4(uCenter+p*uScale,0.0,1.0);\n"+
-"  gl_PointSize=uPoint*aSeed.y*(1.0+fall*0.85);\n"+
-"}\n";
-var FRAG="#version 300 es\n"+
-"precision highp float;\n"+
-"in vec3 vColor; in float vGlow;\n"+
-"out vec4 outColor;\n"+
-"void main(){\n"+
-"  vec2 q=gl_PointCoord-0.5;\n"+
-"  float r=length(q)*2.0;\n"+
-"  float a=smoothstep(1.0,0.55,r);\n"+
-"  if(a<0.01) discard;\n"+
-"  vec3 col=vColor*(1.0+vGlow*0.35);\n"+
-"  outColor=vec4(col,a*0.97);\n"+
-"}\n";
-function shader(type,src){
-  var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
-  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){gl.deleteShader(s);return null}
-  return s;
-}
-var vs=shader(gl.VERTEX_SHADER,VERT), fs=shader(gl.FRAGMENT_SHADER,FRAG);
-if(!vs||!fs)return;
-var prog=gl.createProgram();
-gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);
-if(!gl.getProgramParameter(prog,gl.LINK_STATUS))return;
-gl.useProgram(prog);
-var U={};
-["uCenter","uScale","uPointer","uVel","uEnergy","uTime","uPoint"].forEach(function(n){
-  U[n]=gl.getUniformLocation(prog,n);
-});
-gl.enable(gl.BLEND);
-gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
-
-var count=0, ready=false;
-function buildParticles(img){
-  var S=240, cv=document.createElement("canvas");
-  cv.width=S;cv.height=S;
-  var cx=cv.getContext("2d",{willReadFrequently:true});
-  cx.drawImage(img,0,0,S,S);
-  var data;
-  try{data=cx.getImageData(0,0,S,S).data}catch(e){return false}
-  /* flood-fill the near-black backdrop from the borders; the mascot's dark
-     sphere is enclosed by its coloured rim, so it is kept */
-  var bg=new Uint8Array(S*S), stack=[];
-  function isDark(i){var o=i*4;return Math.max(data[o],data[o+1],data[o+2])<20}
-  for(var x=0;x<S;x++){stack.push(x,(S-1)*S+x)}
-  for(var y=0;y<S;y++){stack.push(y*S,y*S+S-1)}
-  while(stack.length){
-    var i=stack.pop();
-    if(bg[i]||!isDark(i))continue;
-    bg[i]=1;
-    var px=i%S, py=(i/S)|0;
-    if(px>0)stack.push(i-1);
-    if(px<S-1)stack.push(i+1);
-    if(py>0)stack.push(i-S);
-    if(py<S-1)stack.push(i+S);
-  }
-  var cand=[];
-  for(var j=0;j<S*S;j++)if(!bg[j])cand.push(j);
-  if(cand.length<500)return false;
-  var target=window.innerWidth<820?6500:16500;
-  var stride=Math.max(1,Math.floor(cand.length/target));
-  var n=Math.floor(cand.length/stride);
-  var buf=new Float32Array(n*7), k=0;
-  for(var c=0;c<cand.length&&k<n;c+=stride){
-    var idx=cand[c], o=idx*4;
-    var gx=idx%S, gy=(idx/S)|0;
-    buf[k*7]=((gx+0.5)/S)*2-1+(Math.random()-0.5)*0.004;
-    buf[k*7+1]=1-((gy+0.5)/S)*2+(Math.random()-0.5)*0.004;
-    buf[k*7+2]=Math.min(1,data[o]/255*1.06);
-    buf[k*7+3]=Math.min(1,data[o+1]/255*1.06);
-    buf[k*7+4]=Math.min(1,data[o+2]/255*1.06);
-    buf[k*7+5]=Math.random();
-    buf[k*7+6]=0.75+Math.random()*0.6;
-    k++;
-  }
-  count=k;
-  var vao=gl.createVertexArray();
-  gl.bindVertexArray(vao);
-  var vbo=gl.createBuffer();
-  gl.bindBuffer(gl.ARRAY_BUFFER,vbo);
-  gl.bufferData(gl.ARRAY_BUFFER,buf,gl.STATIC_DRAW);
-  var strideB=7*4;
-  gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,strideB,0);
-  gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.FLOAT,false,strideB,8);
-  gl.enableVertexAttribArray(2);gl.vertexAttribPointer(2,2,gl.FLOAT,false,strideB,20);
-  return true;
-}
-
-var W=0,H=0,dpr=1,center=[0,0],scale=[0.5,0.5],pointPx=4;
-function resize(){
-  var r=section.getBoundingClientRect();
-  W=Math.max(1,r.width);H=Math.max(1,r.height);
-  dpr=Math.min(window.devicePixelRatio||1,window.innerWidth<820?1.35:1.75);
-  canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
-  gl.viewport(0,0,canvas.width,canvas.height);
-  var mobile=W<820;
-  var size=mobile?Math.min(W*0.84,H*0.44):Math.min(W*0.58,H*0.8,660);
-  var cxp=mobile?W*0.5:W*0.64, cyp=mobile?H*0.33:H*0.48;
-  center=[(cxp/W)*2-1,1-(cyp/H)*2];
-  scale=[size/W,size/H];
-  pointPx=Math.max(2.4,(size/150)*dpr*1.55);
-}
-resize();
-
-var pointer=[10,10], pointerTarget=[10,10], vel=[0,0], velTarget=[0,0];
-var energy=0, lastMove=0, lastXY=null;
-function onMove(e){
-  var r=section.getBoundingClientRect();
-  var x=e.clientX-r.left, y=e.clientY-r.top;
-  var clipX=(x/W)*2-1, clipY=1-(y/H)*2;
-  pointerTarget=[(clipX-center[0])/scale[0],(clipY-center[1])/scale[1]];
-  var now=performance.now();
-  if(lastXY&&now>lastMove){
-    var dt=Math.max(8,now-lastMove)/1000;
-    var vx=((x-lastXY[0])/W*2/scale[0])/dt, vy=(-(y-lastXY[1])/H*2/scale[1])/dt;
-    var sp=Math.sqrt(vx*vx+vy*vy);
-    velTarget=[Math.max(-1.4,Math.min(1.4,vx*0.14)),Math.max(-1.4,Math.min(1.4,vy*0.14))];
-    energy=Math.min(1,energy+sp*0.16+0.08);
-  }else{
-    energy=Math.min(1,energy+0.25);
-  }
-  lastXY=[x,y];lastMove=now;
-  kick();
-}
-section.addEventListener("pointermove",onMove,{passive:true});
-section.addEventListener("pointerdown",function(e){
-  onMove(e);energy=1;kick();
-},{passive:true});
-section.addEventListener("pointerleave",function(){lastXY=null;velTarget=[0,0]});
-
-var raf=0,onScreen=false,lastT=performance.now(),startT=performance.now();
-function frame(now){
-  raf=0;
-  if(!ready||!onScreen||document.hidden)return;
-  var dt=Math.max(0,Math.min(0.05,(now-lastT)/1000));lastT=now;
-  energy*=Math.exp(-dt*1.7);
-  if(energy<0.002)energy=0;
-  var ease=1-Math.exp(-dt*10);
-  pointer[0]+=(pointerTarget[0]-pointer[0])*ease;
-  pointer[1]+=(pointerTarget[1]-pointer[1])*ease;
-  vel[0]+=(velTarget[0]-vel[0])*ease;
-  vel[1]+=(velTarget[1]-vel[1])*ease;
-  velTarget[0]*=Math.exp(-dt*4);velTarget[1]*=Math.exp(-dt*4);
-  gl.clearColor(0,0,0,0);
-  gl.clear(gl.COLOR_BUFFER_BIT);
-  gl.uniform2f(U.uCenter,center[0],center[1]);
-  gl.uniform2f(U.uScale,scale[0],scale[1]);
-  gl.uniform2f(U.uPointer,pointer[0],pointer[1]);
-  gl.uniform2f(U.uVel,vel[0]*energy,vel[1]*energy);
-  gl.uniform1f(U.uEnergy,energy);
-  gl.uniform1f(U.uTime,(now-startT)/1000);
-  gl.uniform1f(U.uPoint,pointPx);
-  gl.drawArrays(gl.POINTS,0,count);
-  raf=requestAnimationFrame(frame);
-}
-function kick(){
-  if(raf||!ready||!onScreen||document.hidden)return;
-  lastT=performance.now();
-  raf=requestAnimationFrame(frame);
-}
-new IntersectionObserver(function(es){
-  onScreen=es[es.length-1].isIntersecting;
-  if(onScreen)kick();else{cancelAnimationFrame(raf);raf=0}
-},{threshold:0.04}).observe(section);
-document.addEventListener("visibilitychange",function(){
-  if(document.hidden){cancelAnimationFrame(raf);raf=0}else kick();
-});
-var rzT;
-window.addEventListener("resize",function(){
-  clearTimeout(rzT);
-  rzT=setTimeout(function(){resize();kick()},90);
-});
-
-var img=new Image();
-img.onload=function(){
-  if(buildParticles(img)){
-    ready=true;
-    section.classList.add("lq-live");
-    resize();kick();
-  }
-};
-img.src="assets/img-dcc6074594.webp";
-
-}
-if("IntersectionObserver" in window){var __io=new IntersectionObserver(function(es){if(es[0].isIntersecting){__io.disconnect();__init()}},{rootMargin:"700px"});__io.observe(section)}else __init();
 })();
 </script>
 

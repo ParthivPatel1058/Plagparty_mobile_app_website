@@ -123,3 +123,7 @@ html.is-scrolling .livebg.on i { animation-play-state: paused; }
 .glass-dl > a[hidden] { display: none !important; }
 .glass-dl .box-content { box-sizing: content-box; }
 .glass-dl button { font-family: inherit; }
+
+/* Calm, minimal pass: one message per section, nothing competing with the headline and the button. */
+.av-marquee, .gd-chips { display: none !important; }
+.gd-copy .btn { white-space: nowrap; }
