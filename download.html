@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://plagpartysolutions.vercel.app/assets/og-image.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,600;6..12,700;6..12,800;6..12,900&display=swap" />
-<link rel="stylesheet" href="/assets/site.css" />
+<link rel="stylesheet" href="/assets/site.css?v=4" />
 </head>
 <body class="page">
 <div class="live" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -36,7 +36,7 @@
   <h1>Get <span class="hl">PLAGPARTY</span><br />for your phone.</h1>
   <p class="lead">Live rooms, games, Party Jam and Plag Guy, with the friends you actually know. Free on Android, and it opens in any browser too.</p>
   <div style="margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
-    <a class="btn-pg btn-dark" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download id="apkBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg> Download for Android</a>
+    <span class="glass-dl" data-glass-download data-tone="dark" data-after="#steps"><a class="btn-pg btn-dark" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download id="apkBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg> Download for Android</a></span>
     <a class="btn-pg btn-glass" href="https://plagpartysocial.vercel.app" target="_blank" rel="noopener">Open the Web App</a>
   </div>
   <p class="meta">Version 1.5 · about 70 MB · Android 9 or newer · On iPhone? Use the web app.</p>
@@ -71,12 +71,20 @@
   <span>© 2026 PLAGPARTY · Team Pioneers</span>
   <span><a href="/">Home</a> · <a href="/download">Download</a> · <a href="/safety">Safety</a> · <a href="/safety#privacy">Privacy</a> · <a href="/safety#delete">Delete account</a></span>
 </footer>
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v=3"></script>
 <script>
 /* The pool loads only when it is about to be seen. */
 (function(){var el=document.querySelector('[data-float-pool]');if(!el)return;
 var io=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;io.disconnect();var s=document.createElement('script');s.src='/assets/float-pool.js';s.async=true;document.body.appendChild(s)},{rootMargin:'400px'});io.observe(el)})();
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"PLAGPARTY","operatingSystem":"Android 9+","applicationCategory":"SocialNetworkingApplication","softwareVersion":"1.5","fileSize":"70MB","downloadUrl":"https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"image":"https://plagpartysolutions.vercel.app/assets/icon-512.png"}</script>
+<script>
+/* Liquid-glass download button: load its code only when the button is about to be seen. */
+(function(){var w=document.querySelectorAll('[data-glass-download]');if(!w.length||!window.IntersectionObserver)return;
+var io=new IntersectionObserver(function(es){if(!es.some(function(e){return e.isIntersecting}))return;io.disconnect();
+var l=document.createElement('link');l.rel='stylesheet';l.href='/assets/glass.css?v=1';document.head.appendChild(l);
+var s=document.createElement('script');s.src='/assets/glass-download.js?v=2';s.async=true;document.body.appendChild(s)},{rootMargin:'600px'});
+w.forEach(function(el){io.observe(el)})})();
+</script>
 </body>
 </html>

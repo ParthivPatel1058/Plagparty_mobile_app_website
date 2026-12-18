@@ -108,3 +108,18 @@
 /* utilities the pool component uses (it was written for Tailwind) */
 .relative { position: relative; } .absolute { position: absolute; } .inset-0 { inset: 0; } .block { display: block; } .w-full { width: 100%; }
 .overflow-hidden { overflow: hidden; } .cursor-crosshair { cursor: crosshair; } .touch-pan-y { touch-action: pan-y; } .touch-none { touch-action: none; }
+
+/* Scroll performance: the drifting background blobs sit behind glass, so every frame they move the glass has to
+   re-blur. Hold them still while the page is scrolling; they resume when it stops. */
+html.is-scrolling .livebg i, html.is-scrolling .page .live i { animation-play-state: paused; }
+/* Blobs only drift while their section is on screen (site.js adds .on); no permanent GPU layers. */
+html .livebg i { will-change: auto; animation-play-state: paused; }
+html .livebg.on i { animation-play-state: running; }
+html.is-scrolling .livebg.on i { animation-play-state: paused; }
+
+/* Liquid-glass download button: hide the fallback link once the glass button is in, and keep the kit's
+   own box model (the site's global border-box reset would clip its label). */
+.glass-dl { display: inline-flex; vertical-align: middle; }
+.glass-dl > a[hidden] { display: none !important; }
+.glass-dl .box-content { box-sizing: content-box; }
+.glass-dl button { font-family: inherit; }

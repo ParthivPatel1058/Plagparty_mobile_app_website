@@ -1,0 +1,6 @@
+/* Only the Tailwind utilities the liquid-glass kit uses, in a low-priority layer so site CSS still wins. */
+@layer theme, utilities;
+@import "E:/plagsocialapp/node_modules/tailwindcss/theme.css" layer(theme);
+@import "E:/plagsocialapp/node_modules/tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./components/liquid-glass";
+@source "./glass-download-entry.tsx";
