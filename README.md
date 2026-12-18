@@ -2,11 +2,15 @@
 
 PLAGPARTY Android download website. Tagline: "Less feed. More friends."
 
+## Live
+https://plagpartysolutions.vercel.app (Vercel project `plagpartysolutions`, deploys on every push to `main`).
+
 ## Structure
-- `index.html` — the complete website in ONE self-contained file.
-  All CSS, JavaScript and images (base64 data URIs) are inline.
-  No build step, no dependencies to install. Open it in a browser
-  or deploy it as-is (GitHub Pages / Vercel / Netlify).
+- `index.html` — the page (CSS and JS inline). No build step.
+- `assets/` — images, `three.min.js` (3D hero) and `peek-blob.js`: the PLAGPARTY
+  app's Home "Peek Blob", bundled from `src/components/ui/peek-blob.tsx` in the app repo.
+- SEO: `robots.txt`, `sitemap.xml`, `manifest.webmanifest`, `assets/og-image.png`,
+  JSON-LD in the page head, and the Google Search Console file `googleb9d4403174c476ab.html`.
 
 ## What's inside
 - 3D toy-world entry with chunky PLAGPARTY letters and a drivable car
