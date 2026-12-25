@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="description" content="PLAGPARTY is a free online hangout app for friends: private party rooms, group video calls, 70+ two player games, music in sync and a shared whiteboard. Made in India." />
+<meta name="description" content="PLAGPARTY is a free online hangout app for friends: party rooms, group video calls, 70+ two player games, music in sync and a whiteboard. Made in India." />
 <meta name="theme-color" content="#f7f5f1" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://plagpartysolutions.vercel.app/" />
@@ -45,7 +45,7 @@
   if(q||save||(coarse&&(mem<=4||cores<=4)))document.documentElement.classList.add("lite");
 }catch(e){document.documentElement.classList.add("lite")}})();</script>
 <title>PLAGPARTY: Online Hangout &amp; Party App for Friends</title>
-<link rel="stylesheet" href="/assets/site.css?v=7" />
+<link rel="stylesheet" href="/assets/site.css?v=8" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
@@ -190,7 +190,7 @@ p{margin:0}
 .grid-card .feature-face h3{font-size:clamp(20px,2.2vw,27px)}
 .grid-cap{display:flex;justify-content:space-between;padding:9px 4px 0;font-size:12px;font-weight:900;letter-spacing:.1em;
   text-transform:uppercase;color:var(--grey)}
-.grid-cap b{color:var(--red)}
+.grid-cap b{color:#c8232f}
 .helix:not(.enhanced) .helix-view{display:none}
 .helix:not(.enhanced) .helix-grid{position:relative;inset:auto;padding:130px var(--g) 40px;display:grid;
   grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
@@ -558,7 +558,7 @@ footer.vale{position:relative;overflow:hidden;isolation:isolate;padding:0;backgr
   transition:flex .55s cubic-bezier(.2,.85,.25,1),opacity .35s,padding .55s}
 .wl-input::placeholder{color:#9A8B74}
 .wl-form.open .wl-input{flex:1 1 auto;width:auto;opacity:1;padding:0 8px 0 20px}
-.wl-btn{flex:1 1 auto;min-height:54px;padding:12px 28px;border-radius:999px;border:2px solid var(--black);
+.wl-btn{display:flex;align-items:center;justify-content:center;text-decoration:none;flex:1 1 auto;min-height:54px;padding:12px 28px;border-radius:999px;border:2px solid var(--black);
   background:var(--black);color:var(--cream);font-weight:900;font-size:16.5px;white-space:nowrap;
   box-shadow:0 3px 0 rgba(17,17,17,.55);transition:flex .55s cubic-bezier(.2,.85,.25,1),background .25s,transform .25s}
 .wl-btn:hover{background:var(--red);border-color:var(--red-dark)}
@@ -1470,6 +1470,7 @@ html.lite .livebg i{animation-duration:40s}
         <div class="helix-group" id="helixGroup"><div class="helix-screw" id="helixScrew"></div></div>
       </div>
     </div>
+    <h2 class="sr-only">What you can do with friends on PLAGPARTY</h2>
     <div class="helix-grid" id="helixGrid" aria-label="Featured inside PLAGPARTY"></div>
 
     <p class="helix-bio" id="helixBio">PLAGPARTY replaces solo scrolling with <span class="hl">live rooms full of your real friends.</span> Talk, play, sketch, listen — together, beyond the feed.</p>
@@ -1532,7 +1533,7 @@ html.lite .livebg i{animation-duration:40s}
 
     <div class="bento">
       <article class="bento-card b-big spot tilt-bento">
-        <img src="assets/img-470146bc1e.webp" alt="Friends laughing together in a liquid-glass party room with Plag Guy — black sphere, red bucket hat with yellow patch, plain white oval eyes and moustache — floating music, game and chat icons around them" width="1920" height="1200" loading="lazy" />
+        <img src="assets/party-room.webp" srcset="assets/party-room-960.webp 960w, assets/party-room.webp 1920w" sizes="(max-width: 900px) 100vw, 800px" alt="Friends laughing together in a liquid-glass party room with Plag Guy — black sphere, red bucket hat with yellow patch, plain white oval eyes and moustache — floating music, game and chat icons around them" width="1920" height="1200" loading="lazy" />
         <span class="b-iridescent" aria-hidden="true"></span>
         <span class="spot-glow" aria-hidden="true"></span><span class="glass-edge" aria-hidden="true"></span>
         <div class="b-caption">
@@ -1746,7 +1747,7 @@ html.lite .livebg i{animation-duration:40s}
 
 </main>
 
-<footer class="vale" id="waitlist" aria-label="Join the PLAGPARTY launch list">
+<footer class="vale" id="waitlist" aria-label="Get PLAGPARTY">
   <div class="vale-scene" aria-hidden="true">
     <svg viewBox="0 0 1440 980" preserveAspectRatio="xMidYMid slice">
       <defs>
@@ -1828,25 +1829,13 @@ html.lite .livebg i{animation-duration:40s}
       <div class="wl-brand">
         <img src="assets/icon-192.png" alt="PLAGPARTY app icon" width="54" height="54" />
         <b>PLAG<em>PARTY</em></b>
-        <span class="wl-tag">Launch list</span>
+        <span class="wl-tag">Out now</span>
         <span class="stk stk-foot" data-sticker="favorite" data-color="#E63946" aria-hidden="true"></span>
       </div>
-      <h2>Be first in<br />the <span class="hl">party.</span></h2>
-      <p class="wl-sub">PLAGPARTY is almost ready to launch — less feed, more friends, from day one. This is a preview of the launch list; email collection opens with the app.</p>
-      <form class="wl-form" id="wlForm" novalidate>
-        <label class="sr-only" for="wlEmail">Email address</label>
-        <input class="wl-input" id="wlEmail" type="email" name="email" placeholder="you@example.com"
-               autocomplete="email" inputmode="email" aria-describedby="wlMsg" />
-        <button class="wl-btn shimmer-ring" id="wlBtn" type="button" aria-expanded="false">Join the launch list →</button>
-      </form>
-      <p class="wl-msg" id="wlMsg" role="status" aria-live="polite"></p>
-      <p class="wl-note" id="wlNote">Preview form — emails are not stored or sent yet.</p>
-      <div class="wl-done" id="wlDone" hidden>
-        <span class="wl-check stk stk-check" data-sticker="verified" data-color="#E63946" aria-hidden="true"></span>
-        <h3>You're in, bhai!</h3>
-        <p>Added to the launch list preview. Honest note: this page does not store or send your email yet — the real list opens with the app. Till then, the party is already live on the web.</p>
-        <a class="btn btn-red" href="https://app.plagparty.workers.dev" target="_blank" rel="noopener">Open Web App</a>
-      </div>
+      <h2>Get in<br />the <span class="hl">party.</span></h2>
+      <p class="wl-sub">Less feed, more friends, starting today. Free on Android, and in the browser on iPhone and laptop.</p>
+      <p class="wl-form"><a class="wl-btn shimmer-ring" href="https://github.com/ParthivPatel1058/Plagparty_mobile_app_website/releases/latest/download/PLAGPARTY.apk" download>Download for Android →</a></p>
+      <p class="wl-note">Version and install steps are on the <a href="/download">download page</a>.</p>
     </div>
 
     <div class="glass contact-card reveal">
@@ -2775,44 +2764,6 @@ if(!reduced&&window.matchMedia("(pointer:fine)").matches){
   vale.addEventListener("pointerleave",function(){
     tx=0;ty=0;if(!praf)praf=requestAnimationFrame(apply);
   });
-}
-var form=$("#wlForm"),input=$("#wlEmail"),btn=$("#wlBtn"),msg=$("#wlMsg"),
-    note=$("#wlNote"),done=$("#wlDone"),open=false,sending=false;
-function setMsg(t){msg.textContent=t||""}
-btn.addEventListener("click",function(){
-  if(sending)return;
-  if(!open){
-    open=true;
-    form.classList.add("open");
-    btn.textContent="Join";
-    btn.setAttribute("aria-expanded","true");
-    setTimeout(function(){input.focus()},reduced?0:380);
-  }else{
-    doSubmit();
-  }
-});
-input.addEventListener("input",function(){form.classList.remove("err");setMsg("")});
-form.addEventListener("submit",function(e){
-  e.preventDefault();
-  doSubmit();
-});
-function doSubmit(){
-  if(!open||sending)return;
-  var v=input.value.trim();
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
-    form.classList.remove("err");void form.offsetWidth;form.classList.add("err");
-    setMsg("Enter a valid email, bhai — like you@example.com");
-    input.focus();return;
-  }
-  sending=true;
-  btn.disabled=true;input.disabled=true;
-  btn.textContent="Sending…";setMsg("");
-  setTimeout(function(){
-    form.hidden=true;msg.hidden=true;note.hidden=true;
-    done.hidden=false;
-    var h=$("h3",done);if(h){h.setAttribute("tabindex","-1");h.focus({preventScroll:true})}
-    if(window.__plagToast)window.__plagToast('Added to the launch list preview. <span class="hl">Less feed. More friends.</span>');
-  },reduced?150:950);
 }
 })();
 

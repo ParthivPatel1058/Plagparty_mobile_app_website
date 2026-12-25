@@ -62,7 +62,7 @@
 .page h2 { font-size: clamp(32px, 4.6vw, 54px); line-height: 1.02; letter-spacing: -.02em; }
 .page h3 { font-size: 22px; line-height: 1.15; }
 .page .hl { color: #E63946; }
-.page .eyebrow { margin: 0 0 14px; font-weight: 900; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #E63946; }
+.page .eyebrow { margin: 0 0 14px; font-weight: 900; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #c8232f; }
 .page .lead { margin: 18px 0 0; max-width: 34em; font-size: clamp(17px, 2vw, 21px); line-height: 1.55; font-weight: 700; color: #3c3646; }
 .page .muted { color: #5b5466; }
 .hero-pg { padding: 148px 0 56px; text-align: center; }
