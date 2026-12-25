@@ -127,3 +127,10 @@ html.is-scrolling .livebg.on i { animation-play-state: paused; }
 /* Calm, minimal pass: one message per section, nothing competing with the headline and the button. */
 .av-marquee, .gd-chips { display: none !important; }
 .gd-copy .btn { white-space: nowrap; }
+.more-pg { flex-basis: 100%; margin: 0; line-height: 2; }
+.gcard p a, .g-list a, p.meta a { color: #b3202f; }
+.g-head { margin: 34px 0 12px; font-size: 22px; }
+.g-list { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 36px; }
+.g-list li { break-inside: avoid; padding: 9px 0; font-size: 16px; line-height: 1.5; font-weight: 600; color: #4a4356; }
+.g-list a { font-weight: 800; }
+@media (max-width: 860px) { .g-list { columns: 1; } }

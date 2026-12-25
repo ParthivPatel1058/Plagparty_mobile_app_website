@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://plagpartysolutions.vercel.app/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <image:image><image:loc>https://plagpartysolutions.vercel.app/assets/og-image.png</image:loc></image:image>
-  </url>
-  <url><loc>https://plagpartysolutions.vercel.app/download</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://plagpartysolutions.vercel.app/safety</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://plagpartysolutions.vercel.app/assets/og-image.png</image:loc></image:image></url>
+  <url><loc>https://plagpartysolutions.vercel.app/download</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/party-rooms</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/duo-games</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/werewolf</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/whiteboard</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/listen-together</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/social-app-india</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://plagpartysolutions.vercel.app/safety</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>
